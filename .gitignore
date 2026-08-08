@@ -50,3 +50,6 @@ next-env.d.ts
 
 # stray candidate-video originals at repo root (duplicates of assets under /public)
 /*.mp4
+
+.vercel
+.env*
