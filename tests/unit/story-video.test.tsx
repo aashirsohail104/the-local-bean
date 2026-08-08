@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { describe, expect, test, vi } from "vitest";
-import StoryVideo from "@/app/components/story/StoryVideo";
+import StoryVideo from "@/components/story/StoryVideo";
 
 function mockMatchMedia(matches: boolean) {
   Object.defineProperty(window, "matchMedia", {

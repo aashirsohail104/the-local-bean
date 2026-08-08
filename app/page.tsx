@@ -1,7 +1,7 @@
 import Link from "next/link";
-import Hero from "@/app/components/hero/Hero";
-import Showcase from "@/app/components/showcase/Showcase";
-import StoryVideo from "@/app/components/story/StoryVideo";
+import Hero from "@/components/hero/Hero";
+import Showcase from "@/components/showcase/Showcase";
+import StoryVideo from "@/components/story/StoryVideo";
 import { products } from "@/lib/products";
 
 export default function Home() {

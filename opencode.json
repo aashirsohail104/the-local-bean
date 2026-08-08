@@ -1,0 +1,35 @@
+{
+  "$schema": "https://opencode.ai/config.json",
+  "provider": {
+    "agentrouter": {
+      "npm": "@ai-sdk/openai-compatible",
+      "name": "AgentRouter (OpenAI Compatible)",
+      "options": {
+        "baseURL": "https://agentrouter.org/v1",
+          "apiKey": "{env:AGENTROUTER_API_KEY}"
+      },
+      "models": {
+        "gpt-5.6-sol": {
+          "name": "gpt-5.6-sol",
+          "headers": {
+            "Originator": "codex_cli_rs",
+            "User-Agent": "codex_cli_rs/0.101.0 (Mac OS 26.0.1; arm64) Apple_Terminal/464",
+            "Version": "0.101.0"
+          }
+        }
+      }
+    }
+  },
+  "model": "agentrouter/gpt-5.6-sol",
+  "default_agent": "orchestrator",
+  "mcp": {
+    "21st": {
+      "type": "remote",
+      "url": "https://21st.dev/api/mcp",
+      "headers": {
+        "x-api-key": "{env:TWENTY_FIRST_API_KEY}"
+      },
+      "enabled": true
+    }
+  }
+}
