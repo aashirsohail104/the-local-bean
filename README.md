@@ -107,6 +107,12 @@ pnpm build        # Production build
 
 This is an App-Router application using Server Actions, `next/headers`, and a server-side email service. It renders and behaves as intended on a **Node.js runtime host** (for example Vercel). It is not a static export: GitHub Pages serves static files only, so Server-Action features such as form submission and email delivery are not available on a static Pages site.
 
+## Live Demo
+
+Production deployment: **https://the-local-bean.vercel.app**
+
+Source: [github.com/aashirsohail104/the-local-bean](https://github.com/aashirsohail104/the-local-bean)
+
 ## License
 
 No license is currently declared for this project.
